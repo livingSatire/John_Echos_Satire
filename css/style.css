@@ -1,0 +1,75 @@
+@font-face {
+    font-family: "Fira Sans";
+    src: url("../fonts/fira-sans-latin-700-normal.woff2");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Merriweather";
+    src: url("../fonts/merriweather-latin-400-normal.woff2");
+    font-weight: 400;
+}
+
+body {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-family: "Merriweather", serif;
+    line-height: 2;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+h2, h3, h4, h5, h6 {
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 700;
+    color: #89dceb;
+}
+
+article {
+    background-color: #181825;
+    color: #cdd6f4;
+    max-width: 80ch;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.articleContent {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    max-width: 80ch;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.heading {
+    background-color: #11111b;
+    color: #a6e3a1;
+    font-family: "Fira Sans", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1;
+    padding: 40px 0;
+    letter-spacing: 3px;
+}
+
+.description {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    text-align: center;
+}
+
+.posts {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    text-align: center;
+}
+
+.aboutme {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    max-width: 100ch;
+    margin: 0 auto;
+    padding: 0 20px;
+}
